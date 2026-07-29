@@ -44,9 +44,9 @@
 ### I/O Map
 
 <details>
-  <summary>LCD Display Registers</summary>
+  <summary>LCD I/O Registers</summary>
 
-#### LCD Display Registers
+#### LCD I/O Registers
 
 | Start Address | End Address  | Size (bytes) | Type                   | Description                                  |
 | ------------- | ------------ | -----------: | ---------------------- | -------------------------------------------- |
