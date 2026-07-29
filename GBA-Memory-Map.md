@@ -13,9 +13,45 @@
 | `0x04000000`  | `0x040003FE` | `0x000003FF` | `I/O Registers`        | [I/O Registers](#io-map)                      |
 | `0x04000400`  | `0x04FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
 
-### I/O Map
+## Internal Display Memory
 
-#### LCD I/O Registers
+| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
+| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| `0x05000000`  | `0x050003FF` | `0x00000400` | `Palette RAM`          | BG/OBJ Palette RAM (1 Kbyte)                  |
+| `0x05000400`  | `0x05FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
+| `0x06000000`  | `0x06017FFF` | `0x00018000` | `VRAM`                 | Video RAM (96 KBytes)                         |
+| `0x06018000`  | `0x06FFFFFF` | `0x00FE8000` | `[0x00_FE8000]u8`      |                                               |
+| `0x07000000`  | `0x070003FF` | `0x00000400` | `OAM`                  | OBJ Attributes (1 Kbyte)                      |
+| `0x07000400`  | `0x07FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
+
+## External Memory (Game Pak)
+
+| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
+| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| `0x08000000`  | `0x09FFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 0                    |
+| `0x0A000000`  | `0x0BFFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 1                    |
+| `0x0C000000`  | `0x0DFFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 2                    |
+| `0x0E000000`  | `0x0E00FFFF` | `0x00010000` | `GamePak SRAM`         | Maximum 64 KBytes, 8-bit Bus width            |
+| `0x0E010000`  | `0x0FFFFFFF` | `0x01FF0000` | `[0x01_FF0000]u8`      |                                               |
+
+## Unused Memory Area
+
+| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
+| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| `0x10000000`  | `0xFFFFFFFF` | `0xF0000000` | `[0xF000_0000]u8`      | upper 4 bits of address bus unused            |
+
+# Glossary
+
+| Term                         | Description                                            |
+| ---------------------------- | ------------------------------------------------------ |
+| Start Address                | "first byte in space (inclusive)"                      |
+| End Address                  | "last byte in space (inclusive)"                       |
+| `[0xXXXX_XXXX]u8`            | array of `0xXXXX_XXXX` hex bytes                       |
+| `uX` (`X` = `8`, `16`, `32`) | field or struct backed by an `X`-bit unsigned integer  |
+
+# I/O Map
+
+## LCD I/O Registers
 
 <details>
   <summary>LCD I/O Registers</summary>
@@ -65,7 +101,7 @@
 
 </details>
 
-#### Sound Registers
+## Sound Registers
 
 <details>
   <summary>Sound Registers</summary>
@@ -100,7 +136,7 @@
 
 </details>
 
-#### DMA Transfer Channels
+## DMA Transfer Channels
 
 <details>
   <summary>DMA Transfer Channels</summary>
@@ -145,7 +181,7 @@
 
 </details>
 
-#### Timer
+## Timer
 
 <details>
   <summary>DMA Transfer Channels</summary>
@@ -164,7 +200,7 @@
 
 </details>
 
-#### Keypad Input
+## Keypad Input
 
 <details>
   <summary>Keypad Input</summary>
@@ -195,7 +231,7 @@
 
 </details>
 
-#### Interrupt, Waitstate, and Power-Down Control
+## Interrupt, Waitstate, and Power-Down Control
 
 <details>
   <summary>Interrupt, Waitstate, and Power-Down Control</summary>
@@ -214,38 +250,3 @@
 
 </details>
 
-## Internal Display Memory
-
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
-| `0x05000000`  | `0x050003FF` | `0x00000400` | `Palette RAM`          | BG/OBJ Palette RAM (1 Kbyte)                  |
-| `0x05000400`  | `0x05FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
-| `0x06000000`  | `0x06017FFF` | `0x00018000` | `VRAM`                 | Video RAM (96 KBytes)                         |
-| `0x06018000`  | `0x06FFFFFF` | `0x00FE8000` | `[0x00_FE8000]u8`      |                                               |
-| `0x07000000`  | `0x070003FF` | `0x00000400` | `OAM`                  | OBJ Attributes (1 Kbyte)                      |
-| `0x07000400`  | `0x07FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
-
-## External Memory (Game Pak)
-
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
-| `0x08000000`  | `0x09FFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 0                    |
-| `0x0A000000`  | `0x0BFFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 1                    |
-| `0x0C000000`  | `0x0DFFFFFF` | `0x02000000` | `GamePak ROM/FlashROM` | Maximum 32MB, Wait State 2                    |
-| `0x0E000000`  | `0x0E00FFFF` | `0x00010000` | `GamePak SRAM`         | Maximum 64 KBytes, 8-bit Bus width            |
-| `0x0E010000`  | `0x0FFFFFFF` | `0x01FF0000` | `[0x01_FF0000]u8`      |                                               |
-
-## Unused Memory Area
-
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
-| `0x10000000`  | `0xFFFFFFFF` | `0xF0000000` | `[0xF000_0000]u8`      | upper 4 bits of address bus unused            |
-
-# Glossary
-
-| Term                         | Description                                            |
-| ---------------------------- | ------------------------------------------------------ |
-| Start Address                | "first byte in space (inclusive)"                      |
-| End Address                  | "last byte in space (inclusive)"                       |
-| `[0xXXXX_XXXX]u8`            | array of `0xXXXX_XXXX` hex bytes                       |
-| `uX` (`X` = `8`, `16`, `32`) | field or struct backed by an `X`-bit unsigned integer  |
