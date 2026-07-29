@@ -1,22 +1,3 @@
-# Table of Contents
-
-- [Table of Contents](#table-of-contents)
-- [Glossary](#glossary)
-- [Memory Map](#memory-map)
-  - [General Internal Memory](#general-internal-memory)
-    - [I/O Map](#io-map)
-      - [LCD I/O Registers](#lcd-io-registers)
-      - [Sound Registers](#sound-registers)
-      - [DMA Transfer Channels](#dma-transfer-channels)
-      - [Timer Registers](#timer-registers)
-      - [Serial Communications (1)](#serial-communcations-1)
-      - [Keypad Input](#keypad-input)
-      - [Serial Communications (2)](#serial-communcations-2)
-      - [Interrupt, Waitstate, and Power-Down Control](#interrupt-waitstate-and-power-down-control)
-  - [Internal Display Memory](#internal-display-memory)
-  - [External Memory](#external-memory)
-  - [Unused Memory Area](#unused-memory-area)
-
 # Glossary
 
 | Term                         | Description                                            |
@@ -268,3 +249,22 @@
 | Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
 | ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
 | `0x10000000`  | `0xFFFFFFFF` | `0xF0000000` | `[0xF000_0000]u8`      | upper 4 bits of address bus unused            |
+
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [Glossary](#glossary)
+- [Memory Map](#memory-map)
+  - [General Internal Memory](#general-internal-memory)
+    - [I/O Map](#io-map)
+      - [LCD I/O Registers](#lcd-io-registers)
+      - [Sound Registers](#sound-registers)
+      - [DMA Transfer Channels](#dma-transfer-channels)
+      - [Timer Registers](#timer-registers)
+      - [Serial Communications (1)](#serial-communcations-1)
+      - [Keypad Input](#keypad-input)
+      - [Serial Communications (2)](#serial-communcations-2)
+      - [Interrupt, Waitstate, and Power-Down Control](#interrupt-waitstate-and-power-down-control)
+  - [Internal Display Memory](#internal-display-memory)
+  - [External Memory](#external-memory)
+  - [Unused Memory Area](#unused-memory-area)
