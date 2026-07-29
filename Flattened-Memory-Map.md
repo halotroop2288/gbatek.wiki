@@ -134,9 +134,9 @@
 | `0x06018000`  | `0x06FFFFFF` | `0x00FE8000` | `[0x00_FE8000]u8`      |                                               |
 | `0x07000000`  | `0x070003FF` | `0x00000400` | `OAM`                  | OBJ Attributes (1 Kbyte)                      |
 | `0x07000400`  | `0x07FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
-| `0x08000000`  | `0x09FFFFFF` | `0x02000000` | `ROM`                  | Maximum 32MB, Wait State 0                    |
-| `0x0A000000`  | `0x0BFFFFFF` | `0x02000000` | `ROM`                  | Maximum 32MB, Wait State 1                    |
-| `0x0C000000`  | `0x0DFFFFFF` | `0x02000000` | `ROM`                  | Maximum 32MB, Wait State 2                    |
+| `0x08000000`  | `0x09FFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 0                    |
+| `0x0A000000`  | `0x0BFFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 1                    |
+| `0x0C000000`  | `0x0DFFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 2                    |
 | `0x0E000000`  | `0x0E00FFFF` | `0x00010000` | `SRAM`                 | Maximum 64 KBytes, 8-bit Bus width            |
 | `0x0E010000`  | `0x0FFFFFFF` | `0x01FF0000` | `[0x01_FF0000]u8`      |                                               |
 | `0x10000000`  | `0xFFFFFFFF` | `0xF0000000` | `[0xF000_0000]u8`      | upper 4 bits of address bus unused            |
