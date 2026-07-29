@@ -43,10 +43,10 @@
 
 ### I/O Map
 
+#### LCD I/O Registers
+
 <details>
   <summary>LCD I/O Registers</summary>
-
-#### LCD I/O Registers
 
 | Start Address | End Address  | Size (bytes) | Type                   | Description                                  |
 | ------------- | ------------ | -----------: | ---------------------- | -------------------------------------------- |
@@ -93,10 +93,10 @@
 
 </details>
 
+#### Sound Registers
+
 <details>
   <summary>Sound Registers</summary>
-
-#### Sound Registers
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
@@ -128,10 +128,10 @@
 
 </details>
 
+#### DMA Transfer Channels
+
 <details>
   <summary>DMA Transfer Channels</summary>
-
-#### DMA Transfer Channels
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
@@ -156,10 +156,10 @@
 
 </details>
 
+#### Serial Communication (1)
+
 <details>
   <summary>Serial Communication (1)</summary>
-
-#### Serial Communication (1)
 
 | Start Address | End Address  | Size (bytes) | Type                                   | Description                                                                                |
 | ------------- | ------------ | -----------: | -------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -172,10 +172,11 @@
 | `0x0400012C`  | `0x0400012F` | `0x00000004` | `[0x0000_0004]u8`                      |                                                                                            |
 
 </details>
-<details>
-  <summary>DMA Transfer Channels</summary>
 
 #### Timer
+
+<details>
+  <summary>DMA Transfer Channels</summary>
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
@@ -191,10 +192,10 @@
 
 </details>
 
+#### Keypad Input
+
 <details>
   <summary>Keypad Input</summary>
-
-#### Keypad Input
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
@@ -203,10 +204,10 @@
 
 </details>
 
+#### Serial Communication (2)
+
 <details>
   <summary>Serial Communication (2)</summary>
-
-#### Serial Communication (2)
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
@@ -222,10 +223,10 @@
 
 </details>
 
+#### Interrupt, Waitstate, and Power-Down Control
+
 <details>
   <summary>Interrupt, Waitstate, and Power-Down Control</summary>
-
-#### Interrupt, Waitstate, and Power-Down Control
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
