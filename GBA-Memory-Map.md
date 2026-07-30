@@ -108,8 +108,8 @@
 | `0x0400006C`  | `0x0400006D` | `0x00000002` | [`SOUND2CNT_H` (`u16`)](Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 2 Frequency/Control (NR23, NR24) |
 | `0x0400006E`  | `0x0400006F` | `0x00000002` | `[0x0000_0002]u8` | |
 | `0x04000070`  | `0x04000071` | `0x00000002` | [`SOUND3CNT_L` (`u16`)](Sound-Register-Structs#sound3cnt_l-u16) | Channel 3 Stop/Wave RAM select (NR30) |
-| `0x04000072`  | `0x04000073` | `0x00000002` | [`SOUND3CNT_H` (`u16`)] | Channel 3 Length/Volume (NR31, NR32) |
-| `0x04000074`  | `0x04000075` | `0x00000002` | [`SOUND3CNT_X` (`u16`)] | Channel 3 Frequency/Control (NR33, NR34) |
+| `0x04000072`  | `0x04000073` | `0x00000002` | [`SOUND3CNT_H` (`u16`)](Sound-Register-Structs#soound3cnt_h-u16) | Channel 3 Length/Volume (NR31, NR32) |
+| `0x04000074`  | `0x04000075` | `0x00000002` | [`SOUND3CNT_X` (`u16`)](Sound-Register-Structs#sound3cnt_x-u16) | Channel 3 Frequency/Control (NR33, NR34) |
 | `0x04000076`  | `0x04000077` | `0x00000002` | `[0x0000_0002]u8` | |
 | `0x04000078`  | `0x04000079` | `0x00000002` | [`SOUND4CNT_L` (`u16`)](Sound-Register-Structs#sound4cnt_l-u16) | Channel 4 Length/Envelope (NR41, NR42) |
 | `0x0400007A`  | `0x0400007B` | `0x00000002` | `[0x0000_0002]u8` | |
