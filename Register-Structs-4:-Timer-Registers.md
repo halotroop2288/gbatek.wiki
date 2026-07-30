@@ -1,5 +1,3 @@
-# Timer Register Structs
-
 ## TM0CNT_L, TM1CNT_L, TM2CNT_L, TM3CNT_L (`u16`)
 
 | Bit(s) | Type | Readable / Writable | Description |
