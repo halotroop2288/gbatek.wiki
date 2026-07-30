@@ -77,10 +77,10 @@
 | `0x04000036`  | `0x04000037` | `0x00000002` | [`BG3PD` (`u16`)](./LCD-IO-Register-Structs#bg2pd-bg3pd-u16) | BG3 Rotation/Scaling Parameter D (dmy) |
 | `0x04000038`  | `0x0400003B` | `0x00000004` | [`BG3X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u32) | BG3 Reference Point X-Coordinate |
 | `0x0400003C`  | `0x0400003F` | `0x00000004` | [`BG3Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u32) | BG3 Reference Point Y-Coordinate |
-| `0x04000040`  | `0x04000041` | `0x00000002` | [`WIN0H` (`u16`)](./LCD-IO-Register-Structs#win0h-u16) | Window 0 Horizontal Dimensions |
-| `0x04000042`  | `0x04000043` | `0x00000002` | [`WIN1H` (`u16`)](./LCD-IO-Register-Structs#win1h-u16) | Window 1 Horizontal Dimensions |
-| `0x04000044`  | `0x04000045` | `0x00000002` | [`WIN0V` (`u16`)](./LCD-IO-Register-Structs#win0v-u16) | Window 0 Vertical Dimensions |
-| `0x04000046`  | `0x04000047` | `0x00000002` | [`WIN1V` (`u16`)](./LCD-IO-Register-Structs#win1v-u16) | Window 1 Vertical Dimensions |
+| `0x04000040`  | `0x04000041` | `0x00000002` | [`WIN0H` (`u16`)](./LCD-IO-Register-Structs#win0h-win1h-u16) | Window 0 Horizontal Dimensions |
+| `0x04000042`  | `0x04000043` | `0x00000002` | [`WIN1H` (`u16`)](./LCD-IO-Register-Structs#win0h-win1h-u16) | Window 1 Horizontal Dimensions |
+| `0x04000044`  | `0x04000045` | `0x00000002` | [`WIN0V` (`u16`)](./LCD-IO-Register-Structs#win0v-win1v-u16) | Window 0 Vertical Dimensions |
+| `0x04000046`  | `0x04000047` | `0x00000002` | [`WIN1V` (`u16`)](./LCD-IO-Register-Structs#win1v-win1v-u16) | Window 1 Vertical Dimensions |
 | `0x04000048`  | `0x04000049` | `0x00000002` | [`WININ` (`u16`)](./LCD-IO-Register-Structs#winin-u16) | Inside of Window 0 and 1 |
 | `0x0400004A`  | `0x0400004B` | `0x00000002` | [`WINOUT` (`u16`)](./LCD-IO-Register-Structs#winout-u16) | Inside of OBJ Window & Outside of Windows |
 | `0x0400004C`  | `0x0400004D` | `0x00000002` | [`MOSAIC` (`u16`)](./LCD-IO-Register-Structs#mosaic-u16) | Mosaic Size |
