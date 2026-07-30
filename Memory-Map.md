@@ -162,10 +162,10 @@
 
 | Start Address | End Address  | Size   | Type  | Description |
 | ------------- | ------------ | ------ | ----- | ----------- |
-| `0x04000120`  | `0x04000123` | `0x04` | `union(SIODATA32, [2]SIOMULTI0) (u32)` | SIO Data (Normal-32bit Mode; shared with below)<br>SIO Data 0 (Parent) (Multi-Player Mode) |
-| `0x04000122`  | `0x04000123` | `0x02` | `SIOMULTI1` (`u16`)                    | SIO Data 1 (1st Child) (Multi-Player Mode)                                                 |
-| `0x04000124`  | `0x04000125` | `0x02` | `SIOMULTI2` (`u16`)                    | SIO Data 2 (2nd Child) (Multi-Player Mode)                                                 |
-| `0x04000126`  | `0x04000127` | `0x02` | `SIOMULTI3` (`u16`)                    | SIO Data 3 (3rd Child) (Multi-Player Mode)                                                 |
+| `0x04000120`  | `0x04000123` | `0x02` | `union(SIODATA32_L, SIOMULTI0) (u16)` | SIO Data (Normal-32bit Mode)<br>SIO Data 0-1 (Parent) (Multi-Player Mode) |
+| `0x04000124`  | `0x04000125` | `0x02` | `union(SIODATA32_H, SIOMULTI1) (u16)` | SIO Data (Normal-32bit Mode)<br>SIO Data 0-1 (1st Child) (Multi-Player Mode) |
+| `0x04000124`  | `0x04000125` | `0x02` | `SIOMULTI2` (`u16`) | SIO Data 2 (2nd Child) (Multi-Player Mode)                                                 |
+| `0x04000126`  | `0x04000127` | `0x02` | `SIOMULTI3` (`u16`) | SIO Data 3 (3rd Child) (Multi-Player Mode)                                                 |
 | `0x04000128`  | `0x04000129` | `0x02` | `SIOCNT` (`u16`)                       | SIO Control Register                                                                       |
 | `0x0400012A`  | `0x0400012B` | `0x02` | `union(SIOMLT_SEND, SIODATA8) (u16)`   | SIO Data (Local of Multiplayer; shared below)<br>SIO Data (Normal-8bit and UART Mode)      |
 | `0x0400012C`  | `0x0400012F` | `0x04` | `[0x0000_0004]u8`                      |                                                                                            |
