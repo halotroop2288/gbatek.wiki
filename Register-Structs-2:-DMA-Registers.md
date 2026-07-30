@@ -1,5 +1,3 @@
-# DMA Register Structs
-
 ## DMA0SAD, DMA1SAD, DMA2SAD, DMA3SAD (`u32`)
 
 | Bit(s) | Type | Readable / Writable | Description |
