@@ -8,7 +8,7 @@
 | 7 | `u1` | read/write | |
 | 8-15 | `u8` | read/write | Unused (always reads as zero) |
 
-## SOUND12CNT_H (`u16`)
+## SOUND1CNT_H, SOUND2CNT_H (`u16`)
 *Used by:* `SOUND1CNT_H`, `SOUND2CNT_L`
 
 | Bit(s) | Type | Readable / Writable | Description |
@@ -19,7 +19,7 @@
 | 11 | `enum(u1)` | read/write | Envelope direction (`0`=decrease, `1`=increase) |
 | 12-15 | `u4` | read/write | Initial envelope volume |
 
-## SOUND12CNT_X (`u16`)
+## SOUND1CNT_X, SOUND2CNT_X (`u16`)
 *Used by:* `SOUND1CNT_X`, `SOUND2CNT_H`
 
 | Bit(s) | Type | Readable / Writable | Description |
