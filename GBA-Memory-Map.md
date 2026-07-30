@@ -65,30 +65,30 @@
 | `0x0400001A`  | `0x0400001B` | `0x00000002` | [`BG2VOFS` (`u16`)](./LCD-IO-Register-Structs#bg0vofs-bg1vofs-bg2vofs-bg3vofs-u16) | BG2 Y-Offset |
 | `0x0400001C`  | `0x0400001D` | `0x00000002` | [`BG3HOFS` (`u16`)](./LCD-IO-Register-Structs#bg0hofs-bg1hofs-bg2hofs-bg3hofs-u16) | BG3 X-Offset |
 | `0x0400001E`  | `0x0400001F` | `0x00000002` | [`BG3VOFS` (`u16`)](./LCD-IO-Register-Structs#bg0vofs-bg1vofs-bg2vofs-bg3vofs-u16) | BG3 Y-Offset |
-| `0x04000020`  | `0x04000021` | `0x00000002` | `BG2PA` (`u16`)        | BG2 Rotation/Scaling Parameter A (dx)        |
-| `0x04000022`  | `0x04000023` | `0x00000002` | `BG2PB` (`u16`)        | BG2 Rotation/Scaling Parameter B (dmx)       |
-| `0x04000024`  | `0x04000025` | `0x00000002` | `BG2PC` (`u16`)        | BG2 Rotation/Scaling Parameter C (dy)        |
-| `0x04000026`  | `0x04000027` | `0x00000002` | `BG2PD` (`u16`)        | BG2 Rotation/Scaling Parameter D (dmy)       |
-| `0x04000028`  | `0x0400002B` | `0x00000004` | `BG2X` (`u32`)         | BG2 Reference Point X-Coordinate             |
-| `0x0400002C`  | `0x0400002F` | `0x00000004` | `BG2Y` (`u32`)         | BG2 Reference Point Y-Coordinate             |
-| `0x04000030`  | `0x04000031` | `0x00000002` | `BG3PA` (`u16`)        | BG3 Rotation/Scaling Parameter A (dx)        |
-| `0x04000032`  | `0x04000033` | `0x00000002` | `BG3PB` (`u16`)        | BG3 Rotation/Scaling Parameter B (dmx)       |
-| `0x04000034`  | `0x04000035` | `0x00000002` | `BG3PC` (`u16`)        | BG3 Rotation/Scaling Parameter C (dy)        |
-| `0x04000036`  | `0x04000037` | `0x00000002` | `BG3PD` (`u16`)        | BG3 Rotation/Scaling Parameter D (dmy)       |
-| `0x04000038`  | `0x0400003B` | `0x00000004` | `BG3X` (`u32`)         | BG3 Reference Point X-Coordinate             |
-| `0x0400003C`  | `0x0400003F` | `0x00000004` | `BG3Y` (`u32`)         | BG3 Reference Point Y-Coordinate             |
-| `0x04000040`  | `0x04000041` | `0x00000002` | `WIN0H` (`u16`)        | Window 0 Horizontal Dimensions               |
-| `0x04000042`  | `0x04000043` | `0x00000002` | `WIN1H` (`u16`)        | Window 1 Horizontal Dimensions               |
-| `0x04000044`  | `0x04000045` | `0x00000002` | `WIN0V` (`u16`)        | Window 0 Vertical Dimensions                 |
-| `0x04000046`  | `0x04000047` | `0x00000002` | `WIN1V` (`u16`)        | Window 1 Vertical Dimensions                 |
-| `0x04000048`  | `0x04000049` | `0x00000002` | `WININ` (`u16`)        | Inside of Window 0 and 1                     |
-| `0x0400004A`  | `0x0400004B` | `0x00000002` | `WINOUT` (`u16`)       | Inside of OBJ Window & Outside of Windows    |
-| `0x0400004C`  | `0x0400004D` | `0x00000002` | `MOSAIC` (`u16`)       | Mosaic Size                                  |
-| `0x0400004E`  | `0x0400004F` | `0x00000002` | `[0x0000_0002]u8`      |                                              |
-| `0x04000050`  | `0x04000051` | `0x00000002` | `BLDCNT` (`u16`)       | Color Special Effects Selection              |
-| `0x04000052`  | `0x04000053` | `0x00000002` | `BLDALPHA` (`u16`)     | Alpha Blending Coefficients                  |
-| `0x04000054`  | `0x04000055` | `0x00000002` | `BLDY` (`u16`)         | Brightness (Fade-In/Out) Coefficient         |
-| `0x04000056`  | `0x0400005F` | `0x0000000A` | `[0x0000_000A]u8`      |                                              |
+| `0x04000020`  | `0x04000021` | `0x00000002` | [`BG2PA` (`u16`)](./LCD-IO-Register-Structs#bg2pa-bg3pa-u16) | BG2 Rotation/Scaling Parameter A (dx) |
+| `0x04000022`  | `0x04000023` | `0x00000002` | [`BG2PB` (`u16`)](./LCD-IO-Register-Structs#bg2pb-bg3pb-u16) | BG2 Rotation/Scaling Parameter B (dmx) |
+| `0x04000024`  | `0x04000025` | `0x00000002` | [`BG2PC` (`u16`)](./LCD-IO-Register-Structs#bg2pc-bg3pc-u16) | BG2 Rotation/Scaling Parameter C (dy) |
+| `0x04000026`  | `0x04000027` | `0x00000002` | [`BG2PD` (`u16`)](./LCD-IO-Register-Structs#bg2pd-bg3pd-u16) | BG2 Rotation/Scaling Parameter D (dmy) |
+| `0x04000028`  | `0x0400002B` | `0x00000004` | [`BG2X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u16) | BG2 Reference Point X-Coordinate |
+| `0x0400002C`  | `0x0400002F` | `0x00000004` | [`BG2Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u16) | BG2 Reference Point Y-Coordinate |
+| `0x04000030`  | `0x04000031` | `0x00000002` | [`BG3PA` (`u16`)](./LCD-IO-Register-Structs#bg2pa-bg3pa-u16) | BG3 Rotation/Scaling Parameter A (dx) |
+| `0x04000032`  | `0x04000033` | `0x00000002` | [`BG3PB` (`u16`)](./LCD-IO-Register-Structs#bg2pb-bg3pb-u16) | BG3 Rotation/Scaling Parameter B (dmx) |
+| `0x04000034`  | `0x04000035` | `0x00000002` | [`BG3PC` (`u16`)](./LCD-IO-Register-Structs#bg2pc-bg3pc-u16) | BG3 Rotation/Scaling Parameter C (dy) |
+| `0x04000036`  | `0x04000037` | `0x00000002` | [`BG3PD` (`u16`)](./LCD-IO-Register-Structs#bg2pd-bg3pd-u16) | BG3 Rotation/Scaling Parameter D (dmy) |
+| `0x04000038`  | `0x0400003B` | `0x00000004` | [`BG3X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u16) | BG3 Reference Point X-Coordinate |
+| `0x0400003C`  | `0x0400003F` | `0x00000004` | [`BG3Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u16) | BG3 Reference Point Y-Coordinate |
+| `0x04000040`  | `0x04000041` | `0x00000002` | [`WIN0H` (`u16`)](./LCD-IO-Register-Structs#win0h-u16) | Window 0 Horizontal Dimensions |
+| `0x04000042`  | `0x04000043` | `0x00000002` | [`WIN1H` (`u16`)](./LCD-IO-Register-Structs#win1h-u16) | Window 1 Horizontal Dimensions |
+| `0x04000044`  | `0x04000045` | `0x00000002` | [`WIN0V` (`u16`)](./LCD-IO-Register-Structs#win0v-u16) | Window 0 Vertical Dimensions |
+| `0x04000046`  | `0x04000047` | `0x00000002` | [`WIN1V` (`u16`)](./LCD-IO-Register-Structs#win1v-u16) | Window 1 Vertical Dimensions |
+| `0x04000048`  | `0x04000049` | `0x00000002` | [`WININ` (`u16`)](./LCD-IO-Register-Structs#winin-u16) | Inside of Window 0 and 1 |
+| `0x0400004A`  | `0x0400004B` | `0x00000002` | [`WINOUT` (`u16`)](./LCD-IO-Register-Structs#winout-u16) | Inside of OBJ Window & Outside of Windows |
+| `0x0400004C`  | `0x0400004D` | `0x00000002` | [`MOSAIC` (`u16`)](./LCD-IO-Register-Structs#mosaic-u16) | Mosaic Size |
+| `0x0400004E`  | `0x0400004F` | `0x00000002` | `[0x0000_0002]u8` | |
+| `0x04000050`  | `0x04000051` | `0x00000002` | [`BLDCNT` (`u16`)](./LCD-IO-Register-Structs#bldcnt-u16) | Color Special Effects Selection |
+| `0x04000052`  | `0x04000053` | `0x00000002` | [`BLDALPHA` (`u16`)](./LCD-IO-Register-Structs#bldalpha-u16) | Alpha Blending Coefficients |
+| `0x04000054`  | `0x04000055` | `0x00000002` | [`BLDY` (`u16`)](./LCD-IO-Register-Structs#bldy-u16) | Brightness (Fade-In/Out) Coefficient |
+| `0x04000056`  | `0x0400005F` | `0x0000000A` | `[0x0000_000A]u8` | |
 
 </details>
 
