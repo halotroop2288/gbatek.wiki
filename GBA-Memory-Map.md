@@ -42,29 +42,29 @@
 
 # I/O Map
 
-## LCD I/O Registers
+## [LCD I/O Registers](./LCD-IO-Register-Structs)
 
 <details>
   <summary>LCD I/O Registers</summary>
 
 | Start Address | End Address  | Size (bytes) | Type                   | Description                                  |
 | ------------- | ------------ | -----------: | ---------------------- | -------------------------------------------- |
-| `0x04000000`  | `0x04000001` | `0x00000002` | [`DISPCNT` (`u16`)](../LCD-IO-Register-Structs#dispcnt-u16)) | LCD Control |
-| `0x04000002`  | `0x04000003` | `0x00000002` | [`GREEN_SWAP` (`u16`)](../LCD-IO-Register-Structs#green_swap-u16)) | Undocumented - Green Swap |
-| `0x04000004`  | `0x04000005` | `0x00000002` | `DISPSTAT` (`u16`)     | General LCD Status (STAT, LYC)               |
-| `0x04000006`  | `0x04000007` | `0x00000002` | `VCOUNT` (`u16`)       | Vertical Counter (LY)                        |
-| `0x04000008`  | `0x04000009` | `0x00000002` | `BG0CNT` (`u16`)       | BG0 Control                                  |
-| `0x0400000A`  | `0x0400000B` | `0x00000002` | `BG1CNT` (`u16`)       | BG1 Control                                  |
-| `0x0400000C`  | `0x0400000D` | `0x00000002` | `BG2CNT` (`u16`)       | BG2 Control                                  |
-| `0x0400000E`  | `0x0400000F` | `0x00000002` | `BG3CNT` (`u16`)       | BG3 Control                                  |
-| `0x04000010`  | `0x04000011` | `0x00000002` | `BG0HOFS` (`u16`)      | BG0 X-Offset                                 |
-| `0x04000012`  | `0x04000013` | `0x00000002` | `BG0VOFS` (`u16`)      | BG0 Y-Offset                                 |
-| `0x04000014`  | `0x04000015` | `0x00000002` | `BG1HOFS` (`u16`)      | BG1 X-Offset                                 |
-| `0x04000016`  | `0x04000017` | `0x00000002` | `BG1VOFS` (`u16`)      | BG1 Y-Offset                                 |
-| `0x04000018`  | `0x04000019` | `0x00000002` | `BG2HOFS` (`u16`)      | BG2 X-Offset                                 |
-| `0x0400001A`  | `0x0400001B` | `0x00000002` | `BG2VOFS` (`u16`)      | BG2 Y-Offset                                 |
-| `0x0400001C`  | `0x0400001D` | `0x00000002` | `BG3HOFS` (`u16`)      | BG3 X-Offset                                 |
-| `0x0400001E`  | `0x0400001F` | `0x00000002` | `BG3VOFS` (`u16`)      | BG3 Y-Offset                                 |
+| `0x04000000`  | `0x04000001` | `0x00000002` | [`DISPCNT` (`u16`)](./LCD-IO-Register-Structs#dispcnt-u16)) | LCD Control |
+| `0x04000002`  | `0x04000003` | `0x00000002` | [`GREEN_SWAP` (`u16`)](./LCD-IO-Register-Structs#green_swap-u16)) | Undocumented - Green Swap |
+| `0x04000004`  | `0x04000005` | `0x00000002` | [`DISPSTAT` (`u16`)](./LCD-IO-Register-Structs#dispstat-u16) | General LCD Status (STAT, LYC) |
+| `0x04000006`  | `0x04000007` | `0x00000002` | [`VCOUNT` (`u16`)](./LCD-IO-Register-Structs#vcount-u16) | Vertical Counter (LY) |
+| `0x04000008`  | `0x04000009` | `0x00000002` | [`BG0CNT` (`u16`)](./LCD-IO-Register-Structs#bg0cnt-bg1cnt-bg2cnt-bg3cnt-u16) | BG0 Control |
+| `0x0400000A`  | `0x0400000B` | `0x00000002` | [`BG1CNT` (`u16`)](./LCD-IO-Register-Structs#bg0cnt-bg1cnt-bg2cnt-bg3cnt-u16) | BG1 Control |
+| `0x0400000C`  | `0x0400000D` | `0x00000002` | [`BG2CNT` (`u16`)](./LCD-IO-Register-Structs#bg0cnt-bg1cnt-bg2cnt-bg3cnt-u16) | BG2 Control |
+| `0x0400000E`  | `0x0400000F` | `0x00000002` | [`BG3CNT` (`u16`)](./LCD-IO-Register-Structs#bg0cnt-bg1cnt-bg2cnt-bg3cnt-u16)) | BG3 Control |
+| `0x04000010`  | `0x04000011` | `0x00000002` | [`BG0HOFS` (`u16`)](./LCD-IO-Register-Structs#bg0hofs-bg1hofs-bg2hofs-bg3hofs-u16) | BG0 X-Offset |
+| `0x04000012`  | `0x04000013` | `0x00000002` | [`BG0VOFS` (`u16`)](./LCD-IO-Register-Structs#bg0vofs-bg1vofs-bg2vofs-bg3vofs-u16) | BG0 Y-Offset |
+| `0x04000014`  | `0x04000015` | `0x00000002` | [`BG1HOFS` (`u16`)](./LCD-IO-Register-Structs#bg0hofs-bg1hofs-bg2hofs-bg3hofs-u16) | BG1 X-Offset |
+| `0x04000016`  | `0x04000017` | `0x00000002` | [`BG1VOFS` (`u16`)](./LCD-IO-Register-Structs#bg0vofs-bg1vofs-bg2vofs-bg3vofs-u16) | BG1 Y-Offset |
+| `0x04000018`  | `0x04000019` | `0x00000002` | [`BG2HOFS`](./LCD-IO-Register-Structs#bg0hofs-bg1hofs-bg2hofs-bg3hofs-u16) (`u16`) | BG2 X-Offset |
+| `0x0400001A`  | `0x0400001B` | `0x00000002` | [`BG2VOFS` (`u16`)](./LCD-IO-Register-Structs#bg0vofs-bg1vofs-bg2vofs-bg3vofs-u16) | BG2 Y-Offset |
+| `0x0400001C`  | `0x0400001D` | `0x00000002` | [`BG3HOFS`](./LCD-IO-Register-Structs#bg0hofs-bg1hofs-bg2hofs-bg3hofs-u16) (`u16`) | BG3 X-Offset |
+| `0x0400001E`  | `0x0400001F` | `0x00000002` | `BG3VOFS` (`u16`) | BG3 Y-Offset |
 | `0x04000020`  | `0x04000021` | `0x00000002` | `BG2PA` (`u16`)        | BG2 Rotation/Scaling Parameter A (dx)        |
 | `0x04000022`  | `0x04000023` | `0x00000002` | `BG2PB` (`u16`)        | BG2 Rotation/Scaling Parameter B (dmx)       |
 | `0x04000024`  | `0x04000025` | `0x00000002` | `BG2PC` (`u16`)        | BG2 Rotation/Scaling Parameter C (dy)        |
