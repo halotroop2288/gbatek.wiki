@@ -34,7 +34,7 @@
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
 | 0-4 | `u5` | read/write | |
-| 5 | `bool` | read/write | Wave RAM bank (`0`=0, `1`=1) |
+| 5 | `u1` | read/write | Wave RAM bank |
 | 6 | `bool` | read/write | Wave RAM bank mode (`0`=2×32 samples, `1`=1×64 samples) |
 | 7 | `bool` | read/write | Sound channel enable |
 | 8-15 | `u8` | read/write | |
