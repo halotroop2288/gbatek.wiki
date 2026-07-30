@@ -69,14 +69,14 @@
 | `0x04000022`  | `0x04000023` | `0x00000002` | [`BG2PB` (`u16`)](./LCD-IO-Register-Structs#bg2pb-bg3pb-u16) | BG2 Rotation/Scaling Parameter B (dmx) |
 | `0x04000024`  | `0x04000025` | `0x00000002` | [`BG2PC` (`u16`)](./LCD-IO-Register-Structs#bg2pc-bg3pc-u16) | BG2 Rotation/Scaling Parameter C (dy) |
 | `0x04000026`  | `0x04000027` | `0x00000002` | [`BG2PD` (`u16`)](./LCD-IO-Register-Structs#bg2pd-bg3pd-u16) | BG2 Rotation/Scaling Parameter D (dmy) |
-| `0x04000028`  | `0x0400002B` | `0x00000004` | [`BG2X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u16) | BG2 Reference Point X-Coordinate |
-| `0x0400002C`  | `0x0400002F` | `0x00000004` | [`BG2Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u16) | BG2 Reference Point Y-Coordinate |
+| `0x04000028`  | `0x0400002B` | `0x00000004` | [`BG2X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u32) | BG2 Reference Point X-Coordinate |
+| `0x0400002C`  | `0x0400002F` | `0x00000004` | [`BG2Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u32) | BG2 Reference Point Y-Coordinate |
 | `0x04000030`  | `0x04000031` | `0x00000002` | [`BG3PA` (`u16`)](./LCD-IO-Register-Structs#bg2pa-bg3pa-u16) | BG3 Rotation/Scaling Parameter A (dx) |
 | `0x04000032`  | `0x04000033` | `0x00000002` | [`BG3PB` (`u16`)](./LCD-IO-Register-Structs#bg2pb-bg3pb-u16) | BG3 Rotation/Scaling Parameter B (dmx) |
 | `0x04000034`  | `0x04000035` | `0x00000002` | [`BG3PC` (`u16`)](./LCD-IO-Register-Structs#bg2pc-bg3pc-u16) | BG3 Rotation/Scaling Parameter C (dy) |
 | `0x04000036`  | `0x04000037` | `0x00000002` | [`BG3PD` (`u16`)](./LCD-IO-Register-Structs#bg2pd-bg3pd-u16) | BG3 Rotation/Scaling Parameter D (dmy) |
-| `0x04000038`  | `0x0400003B` | `0x00000004` | [`BG3X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u16) | BG3 Reference Point X-Coordinate |
-| `0x0400003C`  | `0x0400003F` | `0x00000004` | [`BG3Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u16) | BG3 Reference Point Y-Coordinate |
+| `0x04000038`  | `0x0400003B` | `0x00000004` | [`BG3X` (`u32`)](./LCD-IO-Register-Structs#bg2x-bg3x-u32) | BG3 Reference Point X-Coordinate |
+| `0x0400003C`  | `0x0400003F` | `0x00000004` | [`BG3Y` (`u32`)](./LCD-IO-Register-Structs#bg2y-bg3y-u32) | BG3 Reference Point Y-Coordinate |
 | `0x04000040`  | `0x04000041` | `0x00000002` | [`WIN0H` (`u16`)](./LCD-IO-Register-Structs#win0h-u16) | Window 0 Horizontal Dimensions |
 | `0x04000042`  | `0x04000043` | `0x00000002` | [`WIN1H` (`u16`)](./LCD-IO-Register-Structs#win1h-u16) | Window 1 Horizontal Dimensions |
 | `0x04000044`  | `0x04000045` | `0x00000002` | [`WIN0V` (`u16`)](./LCD-IO-Register-Structs#win0v-u16) | Window 0 Vertical Dimensions |
