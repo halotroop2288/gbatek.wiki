@@ -2,8 +2,8 @@
 
 ## General Internal Memory
 
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| Start Address | End Address  | Size         | Type                   | Description                                   |
+| ------------- | ------------ | ------------ | ---------------------- | --------------------------------------------- |
 | `0x00000000`  | `0x00003FFF` | `0x00004000` | `BIOS`                 | System ROM (16 KBytes)                        |
 | `0x00004000`  | `0x01FFFFFF` | `0x01FFC000` | `[0x01_FFC000]u8`      |                                               |
 | `0x02000000`  | `0x0203FFFF` | `0x00040000` | `WRAM`                 | On-board Work RAM (256 KBytes), 2 Wait        |
@@ -15,8 +15,8 @@
 
 ## Internal Display Memory
 
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| Start Address | End Address  | Size         | Type                   | Description                                   |
+| ------------- | ------------ | ------------ | ---------------------- | --------------------------------------------- |
 | `0x05000000`  | `0x050003FF` | `0x00000400` | `PaletteRAM`           | BG/OBJ Palette RAM (1 Kbyte)                  |
 | `0x05000400`  | `0x05FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
 | `0x06000000`  | `0x06017FFF` | `0x00018000` | `VRAM`                 | Video RAM (96 KBytes)                         |
@@ -26,8 +26,8 @@
 
 ## External Memory (Game Pak)
 
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| Start Address | End Address  | Size         | Type                   | Description                                   |
+| ------------- | ------------ | ------------ | ---------------------- | --------------------------------------------- |
 | `0x08000000`  | `0x09FFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 0                    |
 | `0x0A000000`  | `0x0BFFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 1                    |
 | `0x0C000000`  | `0x0DFFFFFF` | `0x02000000` | `WSROM`                | Maximum 32MB, Wait State 2                    |
@@ -36,8 +36,8 @@
 
 ## Unused Memory Area
 
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                   |
-| ------------- | ------------ | -----------: | ---------------------- | --------------------------------------------- |
+| Start Address | End Address  | Size         | Type                   | Description                                   |
+| ------------- | ------------ | ------------ | ---------------------- | --------------------------------------------- |
 | `0x10000000`  | `0xFFFFFFFF` | `0xF0000000` | `[0xF000_0000]u8`      | upper 4 bits of address bus unused            |
 
 # I/O Map
@@ -47,8 +47,8 @@
 <details>
   <summary>LCD I/O Registers</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                   | Description                                  |
-| ------------- | ------------ | -----------: | ---------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                   | Description                                  |
+| ------------- | ------------ | ------ | ---------------------- | -------------------------------------------- |
 | `0x04000000`  | `0x04000001` | `0x02` | [`DISPCNT` (`u16`)](./LCD-IO-Register-Structs#dispcnt-u16) | LCD Control |
 | `0x04000002`  | `0x04000003` | `0x02` | [`GREEN_SWAP` (`u16`)](./LCD-IO-Register-Structs#green_swap-u16) | Undocumented - Green Swap |
 | `0x04000004`  | `0x04000005` | `0x02` | [`DISPSTAT` (`u16`)](./LCD-IO-Register-Structs#dispstat-u16) | General LCD Status (STAT, LYC) |
@@ -97,8 +97,8 @@
 <details>
   <summary>Sound Registers</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                    | Description                                  |
+| ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
 | `0x04000060`  | `0x04000061` | `0x02` | [`SOUND1CNT_L` (`u16`)](./Sound-Register-Structs#sound1cnt_l-u16) | Channel 1 Sweep register (NR10) |
 | `0x04000062`  | `0x04000063` | `0x02` | [`SOUND1CNT_H` (`u16`)](./Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 1 Duty/Length/Envelope (NR11, NR12) |
 | `0x04000064`  | `0x04000065` | `0x02` | [`SOUND1CNT_X` (`u16`)](./Sound-Register-Structs#sound1cnt_x-sound2cnt_x-u16) | Channel 1 Frequency/Control (NR13, NR14) |
@@ -132,8 +132,8 @@
 <details>
   <summary>DMA Transfer Channels</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                    | Description                                  |
+| ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
 | `0x040000A8`  | `0x040000AF` | `0x08` | `[0x0000_0008]u8` |                                              |
 | `0x040000B0`  | `0x040000B3` | `0x04` | `DMA0SAD` (`u32`) | DMA 0 Source Address                         |
 | `0x040000B4`  | `0x040000B7` | `0x04` | `DMA0DAD` (`u32`) | DMA 0 Destination Address                    |
@@ -160,8 +160,8 @@
 <details>
   <summary>Serial Communication (1)</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                                   | Description                                                                                |
-| ------------- | ------------ | -----------: | -------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Start Address | End Address  | Size   | Type  | Description |
+| ------------- | ------------ | ------ | ----- | ----------- |
 | `0x04000120`  | `0x04000123` | `0x04` | `union(SIODATA32, [2]SIOMULTI0) (u32)` | SIO Data (Normal-32bit Mode; shared with below)<br>SIO Data 0 (Parent) (Multi-Player Mode) |
 | `0x04000122`  | `0x04000123` | `0x02` | `SIOMULTI1` (`u16`)                    | SIO Data 1 (1st Child) (Multi-Player Mode)                                                 |
 | `0x04000124`  | `0x04000125` | `0x02` | `SIOMULTI2` (`u16`)                    | SIO Data 2 (2nd Child) (Multi-Player Mode)                                                 |
@@ -177,8 +177,8 @@
 <details>
   <summary>DMA Transfer Channels</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                    | Description                                  |
+| ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
 | `0x04000100`  | `0x04000101` | `0x02` | `TM0CNT_L` (`u16`)      | Timer 0 Counter/Reload                       |
 | `0x04000102`  | `0x04000103` | `0x02` | `TM0CNT_H` (`u16`)      | Timer 0 Control                              |
 | `0x04000104`  | `0x04000105` | `0x02` | `TM1CNT_L` (`u16`)      | Timer 1 Counter/Reload                       |
@@ -196,8 +196,8 @@
 <details>
   <summary>Keypad Input</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                    | Description                                  |
+| ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
 | `0x04000130`  | `0x04000131` | `0x02` | `KEYINPUT` (`u16`)      | Key Status                                   |
 | `0x04000132`  | `0x04000133` | `0x02` | `KEYCNT` (`u16`)        | Key Interrupt Control                        |
 
@@ -208,8 +208,8 @@
 <details>
   <summary>Serial Communication (2)</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size   | Type                    | Description                                  |
+| ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
 | `0x04000134`  | `0x04000135` | `0x02` | `RCNT` (`u16`)          | SIO Mode Select/General Purpose Data         |
 | `0x04000136`  | `0x04000137` | `0x02` | `IR` (`u16`)            | Infrared Register (Prototypes only)          |
 | `0x04000138`  | `0x0400013F` | `0x08` | `[0x0000_0008]u8`       |                                              |
@@ -227,8 +227,8 @@
 <details>
   <summary>Interrupt, Waitstate, and Power-Down Control</summary>
 
-| Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
-| ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
+| Start Address | End Address  | Size       | Type                    | Description                                  |
+| ------------- | -------------| ---------- | ----------------------- | -------------------------------------------- |
 | `0x04000200`  | `0x04000201` | `0x000002` | `IE` (`u16`)            | Interrupt Enable Register                    |
 | `0x04000202`  | `0x04000203` | `0x000002` | `IF` (`u16`)            | Interrupt Request Flags / IRQ Acknowledge    |
 | `0x04000204`  | `0x04000205` | `0x000002` | `WAITCNT` (`u16`)       | Game Pak Waitstate Control                   |
