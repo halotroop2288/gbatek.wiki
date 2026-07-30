@@ -49,8 +49,8 @@
 
 | Start Address | End Address  | Size (bytes) | Type                   | Description                                  |
 | ------------- | ------------ | -----------: | ---------------------- | -------------------------------------------- |
-| `0x04000000`  | `0x04000001` | `0x00000002` | `DISPCNT` (`u16`)      | LCD Control                                  |
-| `0x04000002`  | `0x04000003` | `0x00000002` | `GREEN_SWAP` (`u16`)   | Undocumented - Green Swap                    |
+| `0x04000000`  | `0x04000001` | `0x00000002` | [`DISPCNT` (`u16`)](../LCD-IO-Register-Structs#dispcnt-u16)) | LCD Control |
+| `0x04000002`  | `0x04000003` | `0x00000002` | [`GREEN_SWAP` (`u16`)](../LCD-IO-Register-Structs#green_swap-u16)) | Undocumented - Green Swap |
 | `0x04000004`  | `0x04000005` | `0x00000002` | `DISPSTAT` (`u16`)     | General LCD Status (STAT, LYC)               |
 | `0x04000006`  | `0x04000007` | `0x00000002` | `VCOUNT` (`u16`)       | Vertical Counter (LY)                        |
 | `0x04000008`  | `0x04000009` | `0x00000002` | `BG0CNT` (`u16`)       | BG0 Control                                  |
