@@ -1,5 +1,3 @@
-# LCD I/O Register Structs
-
 ## DISPCNT (`u16`)
 
 | Bit(s) | Type | Readable / Writable | Description |
