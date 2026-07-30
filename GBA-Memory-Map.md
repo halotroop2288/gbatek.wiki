@@ -99,31 +99,31 @@
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
-| `0x04000060`  | `0x04000061` | `0x02` | [`SOUND1CNT_L` (`u16`)](Sound-Register-Structs#sound1cnt_l-u16) | Channel 1 Sweep register (NR10) |
-| `0x04000062`  | `0x04000063` | `0x02` | [`SOUND1CNT_H` (`u16`)](Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 1 Duty/Length/Envelope (NR11, NR12) |
-| `0x04000064`  | `0x04000065` | `0x02` | [`SOUND1CNT_X` (`u16`)](Sound-Register-Structs#sound1cnt_x-sound2cnt_x-u16) | Channel 1 Frequency/Control (NR13, NR14) |
+| `0x04000060`  | `0x04000061` | `0x02` | [`SOUND1CNT_L` (`u16`)](./Sound-Register-Structs#sound1cnt_l-u16) | Channel 1 Sweep register (NR10) |
+| `0x04000062`  | `0x04000063` | `0x02` | [`SOUND1CNT_H` (`u16`)](./Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 1 Duty/Length/Envelope (NR11, NR12) |
+| `0x04000064`  | `0x04000065` | `0x02` | [`SOUND1CNT_X` (`u16`)](./Sound-Register-Structs#sound1cnt_x-sound2cnt_x-u16) | Channel 1 Frequency/Control (NR13, NR14) |
 | `0x04000066`  | `0x04000067` | `0x02` | `[0x0000_0002]u8`       | |
-| `0x04000068`  | `0x04000069` | `0x02` | [`SOUND2CNT_L` (`u16`)](Sound-Register-Structs#sound1cnt_l-sound2cnt_l-u16) | Channel 2 Duty/Length/Envelope (NR21, NR22) |
+| `0x04000068`  | `0x04000069` | `0x02` | [`SOUND2CNT_L` (`u16`)](./Sound-Register-Structs#sound1cnt_l-sound2cnt_l-u16) | Channel 2 Duty/Length/Envelope (NR21, NR22) |
 | `0x0400006A`  | `0x0400006B` | `0x02` | `[0x0000_0002]u8` | |
-| `0x0400006C`  | `0x0400006D` | `0x02` | [`SOUND2CNT_H` (`u16`)](Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 2 Frequency/Control (NR23, NR24) |
+| `0x0400006C`  | `0x0400006D` | `0x02` | [`SOUND2CNT_H` (`u16`)](./Sound-Register-Structs#sound1cnt_h-sound2cnt_h-u16) | Channel 2 Frequency/Control (NR23, NR24) |
 | `0x0400006E`  | `0x0400006F` | `0x02` | `[0x0000_0002]u8` | |
-| `0x04000070`  | `0x04000071` | `0x02` | [`SOUND3CNT_L` (`u16`)](Sound-Register-Structs#sound3cnt_l-u16) | Channel 3 Stop/Wave RAM select (NR30) |
-| `0x04000072`  | `0x04000073` | `0x02` | [`SOUND3CNT_H` (`u16`)](Sound-Register-Structs#soound3cnt_h-u16) | Channel 3 Length/Volume (NR31, NR32) |
-| `0x04000074`  | `0x04000075` | `0x02` | [`SOUND3CNT_X` (`u16`)](Sound-Register-Structs#sound3cnt_x-u16) | Channel 3 Frequency/Control (NR33, NR34) |
+| `0x04000070`  | `0x04000071` | `0x02` | [`SOUND3CNT_L` (`u16`)](./Sound-Register-Structs#sound3cnt_l-u16) | Channel 3 Stop/Wave RAM select (NR30) |
+| `0x04000072`  | `0x04000073` | `0x02` | [`SOUND3CNT_H` (`u16`)](./Sound-Register-Structs#soound3cnt_h-u16) | Channel 3 Length/Volume (NR31, NR32) |
+| `0x04000074`  | `0x04000075` | `0x02` | [`SOUND3CNT_X` (`u16`)](./Sound-Register-Structs#sound3cnt_x-u16) | Channel 3 Frequency/Control (NR33, NR34) |
 | `0x04000076`  | `0x04000077` | `0x02` | `[0x0000_0002]u8` | |
-| `0x04000078`  | `0x04000079` | `0x02` | [`SOUND4CNT_L` (`u16`)](Sound-Register-Structs#sound4cnt_l-u16) | Channel 4 Length/Envelope (NR41, NR42) |
+| `0x04000078`  | `0x04000079` | `0x02` | [`SOUND4CNT_L` (`u16`)](./Sound-Register-Structs#sound4cnt_l-u16) | Channel 4 Length/Envelope (NR41, NR42) |
 | `0x0400007A`  | `0x0400007B` | `0x02` | `[0x0000_0002]u8` | |
-| `0x0400007C`  | `0x0400007D` | `0x02` | [`SOUND4CNT_H` (`u16`)](Sound-Register-Structs#sound4cnt_h-u16) | Channel 4 Frequency/Control (NR43, NR44) |
-| `0x0400007E`  | `0x0400007F` | `0x02` | `[0x0000_0002]u8`       |                                              |
-| `0x04000080`  | `0x04000081` | `0x02` | [`SOUNDCNT_L` (`u16`)](Sound-Register-Structs#soundcnt_l-u16) | Control Stereo/Volume/Enable (NR50, NR51) |
-| `0x04000082`  | `0x04000083` | `0x02` | [`SOUNDCNT_H` (`u16`)](Sound-Register-Structs#soundcnt_h-u16) | Control Mixing/DMA Control |
-| `0x04000084`  | `0x04000085` | `0x02` | [`SOUNDCNT_X` (`u16`)](Sound-Register-Structs#soundcnt_x-u16) | Control Sound on/off (NR52) |
+| `0x0400007C`  | `0x0400007D` | `0x02` | [`SOUND4CNT_H` (`u16`)](./Sound-Register-Structs#sound4cnt_h-u16) | Channel 4 Frequency/Control (NR43, NR44) |
+| `0x0400007E`  | `0x0400007F` | `0x02` | `[0x0000_0002]u8` |                                              |
+| `0x04000080`  | `0x04000081` | `0x02` | [`SOUNDCNT_L` (`u16`)](./Sound-Register-Structs#soundcnt_l-u16) | Control Stereo/Volume/Enable (NR50, NR51) |
+| `0x04000082`  | `0x04000083` | `0x02` | [`SOUNDCNT_H` (`u16`)](./Sound-Register-Structs#soundcnt_h-u16) | Control Mixing/DMA Control |
+| `0x04000084`  | `0x04000085` | `0x02` | [`SOUNDCNT_X` (`u16`)](./Sound-Register-Structs#soundcnt_x-u16) | Control Sound on/off (NR52) |
 | `0x04000086`  | `0x04000087` | `0x02` | `[0x0000_0002]u8` | |
-| `0x04000088`  | `0x04000089` | `0x02` | [`SOUNDBIAS` (`u16`)](Sound-Register-Structs#soundbias-u16) | Sound PWM Control                            |
+| `0x04000088`  | `0x04000089` | `0x02` | [`SOUNDBIAS` (`u16`)](./Sound-Register-Structs#soundbias-u16) | Sound PWM Control                            |
 | `0x0400008A`  | `0x0400008F` | `0x06` | `[0x0000_0006]u8` | |
-| `0x04000090`  | `0x0400009F` | `0x010` | `[0x20]u8` | Channel 3 Wave Pattern RAM (2 banks!!) |
-| `0x040000A0`  | `0x040000A3` | `0x04` | [`FIFO_A` (`u32`)](Sound-Register-Structs#fifo_a-u16) | Channel A FIFO, Data 0-3                     |
-| `0x040000A4`  | `0x040000A7` | `0x04` | [`FIFO_B` (`u32`)](Sound-Register-Structs#fifo_b-u16) | Channel B FIFO, Data 0-3 |
+| `0x04000090`  | `0x0400009F` | `0x10` | `[0x20]u8` | Channel 3 Wave Pattern RAM (2 banks!!) |
+| `0x040000A0`  | `0x040000A3` | `0x04` | [`FIFO_A` (`u32`)](./Sound-Register-Structs#fifo_a-u16) | Channel A FIFO, Data 0-3                     |
+| `0x040000A4`  | `0x040000A7` | `0x04` | [`FIFO_B` (`u32`)](./Sound-Register-Structs#fifo_b-u16) | Channel B FIFO, Data 0-3 |
 
 </details>
 
@@ -134,24 +134,24 @@
 
 | Start Address | End Address  | Size (bytes) | Type                    | Description                                  |
 | ------------- | -------------| -----------: | ----------------------- | -------------------------------------------- |
-| `0x040000A8`  | `0x040000AF` | `0x08` | `[0x0000_0008]u8`       |                                              |
-| `0x040000B0`  | `0x040000B3` | `0x04` | `DMA0SAD` (`u32`)       | DMA 0 Source Address                         |
-| `0x040000B4`  | `0x040000B7` | `0x04` | `DMA0DAD` (`u32`)       | DMA 0 Destination Address                    |
-| `0x040000B8`  | `0x040000B9` | `0x02` | `DMA0CNT_L` (`u16`)     | DMA 0 Word Count                             |
-| `0x040000BA`  | `0x040000BB` | `0x02` | `DMA0CNT_H` (`u16`)     | DMA 0 Control                                |
-| `0x040000BC`  | `0x040000BF` | `0x04` | `DMA1SAD` (`u32`)       | DMA 1 Source Address                         |
-| `0x040000C0`  | `0x040000C3` | `0x04` | `DMA1DAD` (`u32`)       | DMA 1 Destination Address                    |
-| `0x040000C4`  | `0x040000C5` | `0x02` | `DMA1CNT_L` (`u16`)     | DMA 1 Word Count                             |
-| `0x040000C6`  | `0x040000C7` | `0x02` | `DMA1CNT_H` (`u16`)     | DMA 1 Control                                |
-| `0x040000C8`  | `0x040000CB` | `0x04` | `DMA2SAD` (`u32`)       | DMA 2 Source Address                         |
-| `0x040000CC`  | `0x040000CF` | `0x04` | `DMA2DAD` (`u32`)       | DMA 2 Destination Address                    |
-| `0x040000D0`  | `0x040000D1` | `0x02` | `DMA2CNT_L` (`u16`)     | DMA 2 Word Count                             |
-| `0x040000D2`  | `0x040000D3` | `0x02` | `DMA2CNT_H` (`u16`)     | DMA 2 Control                                |
-| `0x040000D4`  | `0x040000D7` | `0x04` | `DMA3SAD` (`u32`)       | DMA 3 Source Address                         |
-| `0x040000D8`  | `0x040000DB` | `0x04` | `DMA3DAD` (`u32`)       | DMA 3 Destination Address                    |
-| `0x040000DC`  | `0x040000DD` | `0x02` | `DMA3CNT_L` (`u16`)     | DMA 3 Word Count                             |
-| `0x040000DE`  | `0x040000DF` | `0x02` | `DMA3CNT_H` (`u16`)     | DMA 3 Control                                |
-| `0x040000E0`  | `0x040000FF` | `0x20` | `[0x0000_0020]u8`       |                                              |
+| `0x040000A8`  | `0x040000AF` | `0x08` | `[0x0000_0008]u8` |                                              |
+| `0x040000B0`  | `0x040000B3` | `0x04` | `DMA0SAD` (`u32`) | DMA 0 Source Address                         |
+| `0x040000B4`  | `0x040000B7` | `0x04` | `DMA0DAD` (`u32`) | DMA 0 Destination Address                    |
+| `0x040000B8`  | `0x040000B9` | `0x02` | `DMA0CNT_L` (`u16`) | DMA 0 Word Count                             |
+| `0x040000BA`  | `0x040000BB` | `0x02` | `DMA0CNT_H` (`u16`) | DMA 0 Control                                |
+| `0x040000BC`  | `0x040000BF` | `0x04` | `DMA1SAD` (`u32`) | DMA 1 Source Address                         |
+| `0x040000C0`  | `0x040000C3` | `0x04` | `DMA1DAD` (`u32`) | DMA 1 Destination Address                    |
+| `0x040000C4`  | `0x040000C5` | `0x02` | `DMA1CNT_L` (`u16`) | DMA 1 Word Count                             |
+| `0x040000C6`  | `0x040000C7` | `0x02` | `DMA1CNT_H` (`u16`) | DMA 1 Control                                |
+| `0x040000C8`  | `0x040000CB` | `0x04` | `DMA2SAD` (`u32`) | DMA 2 Source Address                         |
+| `0x040000CC`  | `0x040000CF` | `0x04` | `DMA2DAD` (`u32`) | DMA 2 Destination Address                    |
+| `0x040000D0`  | `0x040000D1` | `0x02` | `DMA2CNT_L` (`u16`) | DMA 2 Word Count                             |
+| `0x040000D2`  | `0x040000D3` | `0x02` | `DMA2CNT_H` (`u16`) | DMA 2 Control                                |
+| `0x040000D4`  | `0x040000D7` | `0x04` | `DMA3SAD` (`u32`) | DMA 3 Source Address                         |
+| `0x040000D8`  | `0x040000DB` | `0x04` | `DMA3DAD` (`u32`) | DMA 3 Destination Address                    |
+| `0x040000DC`  | `0x040000DD` | `0x02` | `DMA3CNT_L` (`u16`) | DMA 3 Word Count                             |
+| `0x040000DE`  | `0x040000DF` | `0x02` | `DMA3CNT_H` (`u16`) | DMA 3 Control                                |
+| `0x040000E0`  | `0x040000FF` | `0x20` | `[0x0000_0020]u8` | |
 
 </details>
 
