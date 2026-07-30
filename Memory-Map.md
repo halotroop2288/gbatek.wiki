@@ -172,10 +172,10 @@
 
 </details>
 
-## Timer
+## Timer Registers
 
 <details>
-  <summary>Timer</summary>
+  <summary>Timer Registers</summary>
 
 | Start Address | End Address  | Size   | Type                    | Description                                  |
 | ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
