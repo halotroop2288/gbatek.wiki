@@ -252,6 +252,6 @@
 | ---------------------------- | ------------------------------------------------------ |
 | Start Address                | "first byte in space (inclusive)"                      |
 | End Address                  | "last byte in space (inclusive)"                       |
-| Size                         | Address space, register or field size in hex **bytes** |
+| Size                         | address space, register or field size in hex **bytes** |
 | `[0xXXXX_XXXX]u8`            | array of `0xXXXX_XXXX` hex bytes                       |
 | `uX` (`X` = `8`, `16`, `32`) | field or struct backed by an `X`-bit unsigned integer  |
