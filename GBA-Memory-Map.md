@@ -162,7 +162,7 @@
 
 | Start Address | End Address  | Size (bytes) | Type                                   | Description                                                                                |
 | ------------- | ------------ | -----------: | -------------------------------------- | ------------------------------------------------------------------------------------------ |
-| `0x04000120`  | `0x04000123` | `0x04` | `union(SIODATA32, SIOMULTI0[2]) (u32)` | SIO Data (Normal-32bit Mode; shared with below)<br>SIO Data 0 (Parent) (Multi-Player Mode) |
+| `0x04000120`  | `0x04000123` | `0x04` | `union(SIODATA32, [2]SIOMULTI0) (u32)` | SIO Data (Normal-32bit Mode; shared with below)<br>SIO Data 0 (Parent) (Multi-Player Mode) |
 | `0x04000122`  | `0x04000123` | `0x02` | `SIOMULTI1` (`u16`)                    | SIO Data 1 (1st Child) (Multi-Player Mode)                                                 |
 | `0x04000124`  | `0x04000125` | `0x02` | `SIOMULTI2` (`u16`)                    | SIO Data 2 (2nd Child) (Multi-Player Mode)                                                 |
 | `0x04000126`  | `0x04000127` | `0x02` | `SIOMULTI3` (`u16`)                    | SIO Data 3 (3rd Child) (Multi-Player Mode)                                                 |
