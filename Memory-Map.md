@@ -175,7 +175,7 @@
 ## Timer
 
 <details>
-  <summary>DMA Transfer Channels</summary>
+  <summary>Timer</summary>
 
 | Start Address | End Address  | Size   | Type                    | Description                                  |
 | ------------- | -------------| ------ | ----------------------- | -------------------------------------------- |
