@@ -127,7 +127,12 @@
 | `0x04000300`  | `0x04000300` | `0x00000001` | `POSTFLG` (`u8`)        | Post Boot Flag                               |
 | `0x04000301`  | `0x04000301` | `0x00000001` | `HALTCNT` (`u8`)        | Power Down Control                           |
 | `0x04000302`  | `0x0400040F` | `0x0000010E` | `[0x0000_010E]u8`       |                                              |
-| `0x04000400`  | `0x04FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
+| `0x04000410`  | `0x04000410` | `0x00000001` | `u8`                    | Purpose Unknown / Bug ??? 0xFF               |
+| `0x04000411`  | `0x040007FF` | `0x000003EF` | `[0x0000_03EF]u8`       |                                              |
+| `0x04000800`  | `0x04000803` | `0x00000004` | `u32`                   | Internal Memory Control (R/W)                |
+| `0x04000804`  | `0x047FFFFF` | `0x007FF7FC` | `[0x007F_F7FC]u8`       |                                              |
+| `0x04700000`  | `0x04700003` | `0x00000004` | `ARM7_BOOTCODE` (`u32`) | Disable ARM7 bootrom overlay (3DS only)      |
+| `0x04700405`  | `0x04FFFFFF` | `0x008FFBFC` | `[0x008FFBFC]u8`        |                                              |
 | `0x05000000`  | `0x050003FF` | `0x00000400` | `PaletteRAM`           | BG/OBJ Palette RAM (1 Kbyte)                  |
 | `0x05000400`  | `0x05FFFFFF` | `0x00FFFC00` | `[0x00_FFFC00]u8`      |                                               |
 | `0x06000000`  | `0x06017FFF` | `0x00018000` | `VRAM`                 | Video RAM (96 KBytes)                         |
