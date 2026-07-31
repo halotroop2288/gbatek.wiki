@@ -2,13 +2,13 @@
 
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-31 | `u32` | read/write | SIO Data (Normal-32bit Mode)<br>SIO Data 0 (Parent) (Multi-Player Mode) |
+| 0-31 | `u32` | read/write | SIO Data (Normal-32bit Mode) |
 
-# SIOMULTI1, SIOMULTI2, SIOMULTI3 (u16)
+# SIOMULTI0, SIOMULTI1, SIOMULTI2, SIOMULTI3 (u16)
 
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-15 | `u16` | read/write | SIO Data (Child 1/2/3 in Multi-Player Mode) |
+| 0-15 | `u16` | read/write | SIO Data (Parent 0 / Child 1/2/3 in Multiplayer Mode) |
 
 # SIOCNT (u16)
 
