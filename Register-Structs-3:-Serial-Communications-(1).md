@@ -12,19 +12,38 @@
 
 # SIOCNT (u16)
 
+## Normal
+
+
+
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-1 | `u2` | read/write | Shift clock rate / baud rate (meaning depends on communication mode) |
-| 2 | `enum(u1)` | read/write | Shift clock (`0`=External, `1`=Internal) (Normal mode) |
-| 3 | `u1` | read/write | SD terminal state / reserved (mode-dependent) |
-| 4 | `u1` | read/write | SI terminal state / reserved (mode-dependent) |
-| 5 | `u1` | read/write | SO terminal state / reserved (mode-dependent) |
-| 6-7 | `u2` | read/write | Start / error / mode-specific control bits |
-| 8-11 | `u4` | read/write | Communication mode and mode-specific configuration |
-| 12 | `bool` | read/write | IRQ Enable |
-| 13 | `u1` | read/write | Reserved / mode-dependent |
-| 14 | `u1` | read/write | Reserved / mode-dependent |
-| 15 | `bool` | read/write | Transfer Start / Busy (mode-dependent) |
+| 0 | `enum(u1)` | read/write | Shift Clock (SC) (`0`=External, `1`=Internal) |
+| 1 | `enum(u1)` | read/write | Internal Shift Clock (`0`=256Khz, `1`=2Mhz) |
+| 2 | | | TODO |
+| 3 | | | TODO |
+| 4-6 | | | TODO |
+| 7 | | | TODO |
+| 8-11 | | | TODO |
+| 12 | | | TODO |
+| 13 | | | TODO |
+| 14 | | | TODO |
+| 15 | | | TODO |
+
+## Multiplayer
+
+| Bit(s) | Type | Readable / Writable | Description |
+|--------|------|---------------------|-------------|
+| 0-1 | `enum(u2)` | read/write | Baud rate (`0`=9600bps, `1`=38400bps, `2`=57600bps, `3`=115200bps) |
+| 2 | `enum(u1)` | read-only    | SI-Terminal (`0`=Parent, `1`=Child) |
+| 3 | `enum(u1)` | read-only | SD-Terminal (`0`=Bad connection, `1`=All GBAs Ready) |
+| 4-5 | `u2` | read/write | Multiplayer ID (`0`=Parent, `1`-`3`=1st-3rd child) |
+| 6 | `bool` | read/write | Multi-Player Error (`0`=Normal, `1`=Error) |
+| 7 | `bool` | parent: read/write<br>child:read-only | Start/Busy Bit (`0`=Inactive, `1`=Start/Busy) |
+| 8-11 | `u4` | read/write | Not used. Should be 0. |
+| 12-13 | `u2` | read/write | Marker bits. Must be 0 and 1 for Multiplayer mode |
+| 14 | `bool` | read/write | IRQ Enable (`0`=Disable, `1`=Want IRQ upon completion) |
+| 15 | `u1` | read/write | |
 
 # SIOMLT_SEND, SIODATA8 (u16)
 
