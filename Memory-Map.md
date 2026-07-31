@@ -162,8 +162,8 @@
 
 | Start Address | End Address  | Size   | Type  | Description |
 | ------------- | ------------ | ------ | ----- | ----------- |
-| `0x04000120`  | `0x04000123` | `0x02` | `union(SIODATA32_L, SIOMULTI0) (u16)` | SIO Normal Communication lower 16bit data<br>SIO Data 0 (Parent) (Multi-Player Mode) |
-| `0x04000124`  | `0x04000125` | `0x02` | `union(SIODATA32_H, SIOMULTI1) (u16)` | SIO Normal Communication upper 16bit data<br>SIO Data 1 (1st Child) (Multi-Player Mode) |
+| `0x04000120`  | `0x04000123` | `0x02` | `union(SIODATA32_L, SIOMULTI0) (u16)` | SIO Normal Communication lower 16bit data<br>SIO Data 0 (Parent) (Multiplayer Mode) |
+| `0x04000122`  | `0x04000123` | `0x02` | `union(SIODATA32_H, SIOMULTI1) (u16)` | SIO Normal Communication upper 16bit data<br>SIO Data 1 (1st Child) (Multiplayer Mode) |
 | `0x04000124`  | `0x04000125` | `0x02` | `SIOMULTI2` (`u16`) | SIO Data 2 (2nd Child) (Multiplayer Mode)                                                 |
 | `0x04000126`  | `0x04000127` | `0x02` | `SIOMULTI3` (`u16`) | SIO Data 3 (3rd Child) (Multiplayer Mode)                                                 |
 | `0x04000128`  | `0x04000129` | `0x02` | `SIOCNT` (`u16`)                       | SIO Control Register                                                                       |
