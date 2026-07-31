@@ -1,3 +1,5 @@
+# Memory Map
+
 ## General Internal Memory
 
 | Start Address | End Address  | Size         | Type                   | Description                                   |
