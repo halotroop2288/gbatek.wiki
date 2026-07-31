@@ -14,21 +14,19 @@
 
 ## Normal
 
-
-
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0 | `enum(u1)` | read/write | Shift Clock (SC) (`0`=External, `1`=Internal) |
-| 1 | `enum(u1)` | read/write | Internal Shift Clock (`0`=256Khz, `1`=2Mhz) |
-| 2 | | | TODO |
-| 3 | | | TODO |
-| 4-6 | | | TODO |
-| 7 | | | TODO |
-| 8-11 | | | TODO |
-| 12 | | | TODO |
-| 13 | | | TODO |
-| 14 | | | TODO |
-| 15 | | | TODO |
+| 0 | `enum(u1)` | read/write | Shift Clock (SC) (`0` = External, `1` = Internal) |
+| 1 | `enum(u1)` | read/write | Internal Shift Clock (`0` = 256Khz, `1` = 2Mhz) |
+| 2 | `u1` | read-only | SI State (opponent's SO) (`0` = Low, `1` = High/None) |
+| 3 | `u1` | read/write | SO during inactivity (`0`=Low, `1`=High) (applied ONLY when bit 7 = `0`) |
+| 4-6 | `u3` | read-only | (Always `0`) |
+| 7 | `enum(u1)` | read/write | Start Bit (`0` = Inactive/Ready, `1` = Start/Active) |
+| 8-11 | `u4` | read/write | (Should be 0) |
+| 12 | `enum(u1)` | read/write | Transfer Length (`0` = 8-bit, `1` = 32-bit |
+| 13 | `u1` | read/write | Must be `0` for Normal Mode |
+| 14 | `bool` | read/write | IRQ Enable (`0` = Disable, `1` = Want IRQ upon completion) |
+| 15 | `u1` | read-only | (Always 0) |
 
 ## Multiplayer
 
