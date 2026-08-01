@@ -1,23 +1,30 @@
-## DMA0SAD, DMA1SAD, DMA2SAD, DMA3SAD (`u32`)
+## DMA0SAD (`u32`)
 
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-27 | `u28` | write-only | Source address |
+| 0-26 | `u27` | write-only | Source address |
+| 27-31 | `u5` | write-only | |
+
+## DMA1SAD, DMA2SAD, DMA3SAD (`u32`)
+
+| Bit(s) | Type | Readable / Writable | Description |
+|--------|------|---------------------|-------------|
+| 0-28 | `u28` | write-only | Source address |
 | 28-31 | `u4` | write-only | |
 
 ## DMA0DAD, DMA1DAD, DMA2DAD (`u32`)
 
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-27 | `u28` | write-only | Destination address |
-| 28-31 | u4 | write-only | |
+| 0-26 | `u27` | write-only | Destination address |
+| 27-31 | u5 | write-only | |
 
 ## DMA3DAD (`u32`)
 
 | Bit(s) | Type | Readable / Writable | Description |
 |--------|------|---------------------|-------------|
-| 0-29 | `u30` | write-only | Destination address |
-| 30-31 | `u2` | write-only | |
+| 0-27 | `u28` | write-only | Destination address |
+| 28-31 | u4 | write-only | |
 
 ## DMA0CNT_L, DMA1CNT_L, DMA2CNT_L (`u16`)
 
